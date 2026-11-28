@@ -1,8 +1,21 @@
 # Cosmos Portfolio
 
-A one-page portfolio where your work floats in 3D space. On load, hundreds of project images line up into one halftone picture (a ringed planet, or your own portrait). Scroll and the camera flies forward through the field, with your work coming toward you one piece at a time. Click a piece and it opens in a frosted side panel.
+**Live at: [aquib9911.github.io/cosmos-portfolio](https://aquib9911.github.io/cosmos-portfolio/)**
 
-It's a single `index.html` file. No build step, no framework, no server code.
+## Introduction
+
+Cosmos Portfolio is a portfolio website that turns a body of work into a place you can fly through.
+
+When the page opens, hundreds of project images drift in from the dark and settle into a single halftone picture: a ringed planet by default, or your own portrait. It looks flat, but every image sits at a different depth, so moving the mouse pulls the picture apart. Scroll and the camera flies forward into it. The picture breaks up into a tunnel of work, with projects coming toward you one at a time down the middle. Click any piece and it opens in a frosted glass panel with its story, images and tags.
+
+It's built for designers, studios and creative teams who want their portfolio to feel like an experience rather than a grid of thumbnails. The whole site is a single `index.html` file: no build step, no framework and no server code, so you can host it anywhere for free.
+
+## How to explore it
+
+- **Look:** move the mouse over the opening picture to see it come apart in 3D.
+- **Fly:** scroll, swipe or use the arrow keys to move forward. **Back to home** returns you to the start.
+- **Open:** click a piece that's close enough to read to see its details.
+- **Navigate:** the top bar has **Selected** (featured case studies), **Work**, **About** and **Contact**.
 
 ## Features
 
