@@ -28,6 +28,23 @@ It's built for designers, studios and creative teams who want their portfolio to
 - **Share links:** each project gets its own link (`?w=project-name`). Opening it flies straight to that piece.
 - **Phones:** the layout adapts and the navigation moves into a full-screen menu.
 
+## Motion and interaction details
+
+- **Arrival:** pieces fly in from the dark, centre first, each one landing on its own time. They arrive as their own average colour and then develop into the image.
+- **Living edge:** pieces on the faint edge of the picture never sit still. They keep drifting in on slow currents toward their place on the silhouette, and small "motes" keep arriving from the dark and settling into the face.
+- **Lens:** around the pointer, the picture swells toward you. Each piece slides along its own line of sight, so it grows without leaving its place on screen. Turn it off with `CONFIG.lens`.
+- **Signature:** the pen speeds up on straight strokes, slows into loops and lifts between strokes, with a bright nib and glow. It writes itself again every time you come back to the portrait, and leaves a soft gap around the head.
+- **Custom cursor:** a dot, plus a ring that trails behind and stretches with speed. Over a piece the ring becomes a "View · Project" pill. Over the blurred field while a card is open, it says "Close". Over buttons it swells and is pulled toward the control. It's used only with a mouse or trackpad; turn it off with `CONFIG.customCursor`.
+- **Magnetic buttons:** "Explore the work", "Back to home" and the call-to-action buttons lean toward the pointer and spring back.
+- **Flight:** wheel, touch fling and keys (arrows, Page Up/Down, space, Home). Far pieces are drawn softer (depth of field). Close pieces dissolve as you pass through them. Pieces fade in by colour and size, not by grain.
+- **Hover and open:** a hovered piece brightens and gets a thin white edge. Once open, it drifts about 30% closer over ten seconds and settles back when the card closes. Scrolling hard while a card is open closes it and carries on.
+- **Case studies:** a glint sweeps across them, and a faint light breathes inside their edge.
+- **Flybar:** the number and title roll in as each piece passes, with a progress meter and an "N of 48 works" counter. Soft gradients keep the labels readable during the flight.
+- **Back to home:** a timed reverse flight (1.2 to 2.6 seconds, eased).
+- **Fly to a work:** Selected work and "Next work" fly to the nearest time that work comes down the lane. The camera slides in front of the piece, then the card opens.
+- **Card:** its contents stagger in and gallery images wipe in. "Copy link" shows a toast, and social links appear bottom right on About and Contact.
+- **Performance:** if frames keep running slow, the page draws fewer pixels.
+
 ## Run it locally
 
 Serve the folder with any static server, for example:
