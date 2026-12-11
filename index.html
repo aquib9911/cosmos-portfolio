@@ -345,7 +345,7 @@ const CONFIG = {
   email: 'hello@example.com',
   // Optional: a photo to build the halftone from (a portrait on a dark background works best).
   // Leave empty to use the built-in planet. Must be served from the same folder (e.g. 'portrait.jpg').
-  portrait: '',
+  portrait: 'portrait.png',
   // Optional: your real work. Each: { title, kind, year, desc, tags:[...], image:'work/01.jpg' }.
   // Leave empty to use the generated placeholder covers.
   works: [],
@@ -541,7 +541,7 @@ async function buildSource() {
   g.fillStyle = '#000'; g.fillRect(0, 0, S, S);
   let usedPhoto = false;
   if (CONFIG.portrait) {
-    try { const im = await loadImg(CONFIG.portrait); g.filter = 'grayscale(1) contrast(1.25)'; drawImageCover(g, im, S, S); g.filter = 'none'; usedPhoto = true; } catch (e) { /* fall back */ }
+    try { const im = await loadImg(CONFIG.portrait); g.filter = 'grayscale(1) contrast(1.45)'; drawImageCover(g, im, S, S); g.filter = 'none'; usedPhoto = true; } catch (e) { /* fall back */ }
   }
   if (!usedPhoto) {
     const cx = 200, cy = 222, r = 128, tilt = -0.32;
